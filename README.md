@@ -1,6 +1,6 @@
 # Outrun
 
-This game is for entertainment purposes only. It's easy to navigate, so anyone can play.
+This game is for entertainment purposes only. It's targeted toward children and teens. It's easy to navigate, so anyone can play.
 
 ## Team
 - Nidhi Nambudripad and Emery Carter - Lead Developers
