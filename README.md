@@ -7,9 +7,9 @@ This game is for entertainment purposes only. It's easy to navigate, so anyone c
 - Nidhi Nambudripad - Class and Logic Diagrams 
 - Emery Carter - Project Schedule/Gantt Chart
 ## First buildable version
-- [ ] A user can move a character
-- [ ] The program responds by moving the character on screen
-- [ ] We have limited the first version to moving 2 characters
+- [ ] A user can move a character.
+- [ ] The program responds by moving the character on screen.
+- [ ] We have limited the first version to moving 2 characters.
 
 ## Design pack
 - [ ] User-interface mockup: [view the mockup](design/ui-mockup.png)
