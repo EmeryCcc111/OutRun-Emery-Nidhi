@@ -13,7 +13,7 @@ This game is for entertainment purposes only. It's easy to navigate, so anyone c
 
 ## Design pack
 - [ ] User-interface mockup: [view the mockup](design/ui-mockup.png)
-- [ ] Class diagram: [view the class diagram](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Classdiagram.jpg))
+- [ ] Class diagram: [view the class diagram](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Classdiagram.jpg)
 - [ ] Logic diagram: [view the logic diagram](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Logicdiagram.jpg)
 - [ ] Project schedule: [view the schedule](https://docs.google.com/spreadsheets/d/1D1CBZsGz0Sm3tAKazKr0cTGmTGtX399kX9AECRr4Qf4/edit?gid=0#gid=0)
 
