@@ -24,7 +24,6 @@ class Obstacle {
 
     // Brick walls
     noStroke();
-    fill(255, 35);
     rect(x + 3, y + 3, w - 6, 12, 4);
    
     stroke(45, 33, 27);
