@@ -26,7 +26,6 @@ class Player {
       noFill();
       stroke(#FF3B30);
       strokeWeight(3);
-      float pulse = sin(millis() * 0.01) * 4;
     }
     
     noStroke();
