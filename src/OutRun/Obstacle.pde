@@ -15,7 +15,6 @@ class Obstacle {
   void display() {
     pushStyle();
     noStroke();
-    fill(0, 40);
     rect(x + 5, y + 5, w, h, 6);
 
     stroke(35, 25, 20);
@@ -31,6 +30,7 @@ class Obstacle {
     stroke(45, 33, 27);
     strokeWeight(2);
     line(x + 2, y + h/3, x + w - 2, y + h/3);
-    line(x + 2, y + 2*h/3, x + w - 2, y + 2*h/3);   
+    line(x + 2, y + 2*h/3, x + w - 2, y + 2*h/3);
+    popStyle();
   }
 }
