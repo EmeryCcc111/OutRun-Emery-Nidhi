@@ -1,4 +1,4 @@
-// Nidhi Nambudripad
+// Nidhi Nambudripad and Emery Carter
 
 Timer spawnTimer;
 char screen = 's';  // start, play, game over, win
