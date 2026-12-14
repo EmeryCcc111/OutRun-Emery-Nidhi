@@ -27,12 +27,10 @@ class Player {
       stroke(#FF3B30);
       strokeWeight(3);
       float pulse = sin(millis() * 0.01) * 4;
-      ellipse(cx, cy, w + 16 + pulse, h + 16 + pulse);
     }
     
     noStroke();
     fill(0, 45);
-    ellipse(cx, y + h + 2, w * 0.85, 12);
 
     // Player main body
     stroke(25);
