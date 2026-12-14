@@ -98,7 +98,7 @@ void drawGameOver() {
   fill(20, 22, 30, 215);
   noStroke();
   rect(0, 0, width, height);
-
+//Emery Carter
   // End screen
   fill(#FFFBF1);
   stroke(#FFD166);
