@@ -48,7 +48,7 @@ void draw() {
     break;
   }
 }
-
+//Nidhi Nambudripad made the start screen
 void drawStart() {
   pushStyle();
   fill(#DFB8FC);
