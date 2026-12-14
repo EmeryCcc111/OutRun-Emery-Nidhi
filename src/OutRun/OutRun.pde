@@ -1,3 +1,5 @@
+//Emery Carter and Nidhi Nambudripad
+
 Player p1;
 Player p2;
 Obstacle o1;
@@ -49,17 +51,17 @@ void draw() {
 
 void drawStart() {
   pushStyle();
-  fill(25, 25, 35, 210);
+  fill(#DFB8FC);
   noStroke();
   rect(180, 40, 440, 115, 16);
 
-  fill(255);
+  fill(0);
   textAlign(CENTER, CENTER);
   textSize(28);
-  text("2-PLAYER TAG", width/2, 75);
+  text("2-Player Tag", width/2, 75);
   textSize(16);
-  fill(#FFD166);
-  text("P1: WASD   |   P2: IJKL   |   Press SPACE to Start", width/2, 118);
+  fill(0);
+  text("P1: WASD   |   P2: IJKL   |   Press Space to Start", width/2, 118);
   popStyle();
 }
 
